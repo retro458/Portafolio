@@ -40,6 +40,7 @@ export const proyectos: Proyecto[] = [
     descripcion:
       'Gestión de tareas por roles con notificaciones en tiempo real. Hecho para un despacho contable y desplegado en su Windows Server con Docker y Cloudflare Tunnel.',
     etiquetas: ['ASP.NET Core 9', 'Vue 3', 'SignalR', 'SQL Server', 'Docker'],
+    captura: '/capturas/taskflow.png',
   },
   {
     nombre: 'Lector de DTE',
@@ -48,6 +49,7 @@ export const proyectos: Proyecto[] = [
     descripcion:
       'Reúne las facturas electrónicas de varias empresas desde sus buzones de correo y genera libros de IVA, anexos del F07 y archivos para el sistema contable.',
     etiquetas: ['ASP.NET Core 9', 'Vue 3', 'IMAP', 'SQL Server', 'Windows Server'],
+    captura: '/capturas/lectordte.png',
   },
 ]
 

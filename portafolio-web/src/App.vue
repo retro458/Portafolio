@@ -51,7 +51,7 @@ import { empleos, perfil, proyectos, stack } from './datos'
         Busco un puesto en infraestructura y administración de servidores. Escribime a
         <a :href="`mailto:${perfil.correo}`" class="correo">{{ perfil.correo }}</a> o por LinkedIn.
       </p>
-      <p v-else>Busco un puesto en infraestructura y administración de servidores. Escribime por LinkedIn.</p>
+      <p v-else>Busco un puesto en infraestructura o como desarrollador.</p>
     </section>
 
     <DockEnlaces />
